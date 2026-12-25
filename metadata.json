@@ -1,0 +1,6 @@
+{
+  "name": "Julienne General Enterprises",
+  "description": "Julienne General Enterprises snack shop management and POS system for modern retail operations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
